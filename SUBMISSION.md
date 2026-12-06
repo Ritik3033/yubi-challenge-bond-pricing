@@ -1,8 +1,8 @@
 # Problem 1 – High-Precision Bond Pricing Engine
 **Candidate Name:** Ritik Kumar Singh
 **Institution & Roll Identifier:** VIT Bhopal University | 23BAI11039
-**GitHub Repository Link:** [REPO URL]
-**Target Commit Hash:** [SHA]
+**GitHub Repository Link:** [https://github.com/Ritik3033/yubi-challenge-bond-pricing.git]
+**Target Commit Hash:** [a68fb43a5afd0d71eb05faee9fcbff4034719c8e]
 
 ## 1. Problem Definition
 Price fixed-income instruments deterministically from term sheets and market data: generate coupon schedules under real conventions (day counts, business-day rules, stubs, amortization, redemption premium), convert between yield and price, compute accrued interest and risk, value against a curve, and quantify price elasticity of demand. Identical inputs must give bit-identical outputs at high throughput.
