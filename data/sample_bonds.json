@@ -1,0 +1,38 @@
+{
+  "bonds": [
+    {"id": "SAMPLE-GSEC-2033", "coupon_pct": 7.18, "freq": 2, "issue": "2023-07-24", "maturity": "2033-07-24",
+     "day_count": "30E/360", "calendar": "IN", "settlement_days": 1},
+    {"id": "SAMPLE-UST-ICMA", "coupon_pct": 4.25, "freq": 2, "issue": "2024-02-15", "maturity": "2034-02-15",
+     "day_count": "ACT/ACT-ICMA", "calendar": "WEEKENDS", "settlement_days": 1},
+    {"id": "SAMPLE-NCD-ACT365", "coupon_pct": 9.50, "freq": 1, "issue": "2025-03-31", "maturity": "2029-03-31",
+     "day_count": "ACT/365F", "calendar": "IN", "bdc": "FOLLOWING", "eom": true, "settlement_days": 1},
+    {"id": "SAMPLE-QTR-LONGSTUB", "coupon_pct": 8.75, "freq": 4, "issue": "2026-02-10", "maturity": "2030-12-31",
+     "day_count": "ACT/360", "calendar": "IN", "first_coupon": "2026-09-30", "eom": true, "settlement_days": 2},
+    {"id": "SAMPLE-ZERO-2031", "coupon_pct": 0, "freq": 1, "issue": "2026-01-15", "maturity": "2031-01-15",
+     "day_count": "ACT/365F", "calendar": "WEEKENDS"},
+    {"id": "SAMPLE-AMORT-2030", "coupon_pct": 10.25, "freq": 4, "issue": "2025-06-30", "maturity": "2030-06-30",
+     "day_count": "ACT/ACT-ISDA", "calendar": "IN", "eom": true,
+     "amortization": [{"date": "2028-06-30", "fraction": 0.25}, {"date": "2029-06-30", "fraction": 0.25}]},
+    {"id": "SAMPLE-LEAP-EOM", "coupon_pct": 6.00, "freq": 2, "issue": "2024-02-29", "maturity": "2032-02-29",
+     "day_count": "30/360", "calendar": "WEEKENDS", "eom": true, "redemption": 102}
+  ],
+  "as_of": "2026-12-07",
+  "quotes": {
+    "SAMPLE-GSEC-2033": {"yield_pct": 6.95},
+    "SAMPLE-UST-ICMA": {"clean_price": 99.10},
+    "SAMPLE-NCD-ACT365": {"yield_pct": 9.20},
+    "SAMPLE-QTR-LONGSTUB": {"clean_price": 101.25},
+    "SAMPLE-ZERO-2031": {"yield_pct": 7.40},
+    "SAMPLE-AMORT-2030": {"clean_price": 100.40},
+    "SAMPLE-LEAP-EOM": {"yield_pct": 6.35}
+  },
+  "curve": {
+    "valuation": "2026-12-08",
+    "pillars_pct": [["2027-06-08", 6.30], ["2028-12-08", 6.65], ["2031-12-08", 6.95], ["2036-12-08", 7.10]]
+  },
+  "rfq_observations": {
+    "bond": "SAMPLE-GSEC-2033",
+    "price": [98.20, 98.60, 99.00, 99.40, 99.80, 100.20, 100.60, 101.00],
+    "quantity_mm": [14.8, 12.9, 11.6, 9.4, 8.7, 6.9, 6.2, 4.9]
+  }
+}

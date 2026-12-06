@@ -1,0 +1,15 @@
+[project]
+name = "bondengine"
+version = "1.0.0"
+requires-python = "==3.12.*"
+dependencies = []                      # runtime is standard library only
+
+[project.optional-dependencies]
+test = ["pytest==8.3.4"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+[tool.setuptools.package-data]
+bondengine = ["data/*.json"]
+[tool.pytest.ini_options]
+testpaths = ["tests"]
